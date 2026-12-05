@@ -1,0 +1,5 @@
+LIBRARY calculator.dll
+EXPORTS
+    blend
+    step
+    highest

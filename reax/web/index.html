@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11151e">
+  <title>REAX Lab — Program Analysis</title>
+  <link rel="icon" href="/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview">
+        <img src="/mark.svg" alt="" width="34" height="34">
+        <span><strong>REAX Lab</strong><small>Research platform</small></span>
+      </a>
+      <nav id="nav" aria-label="Workspace"></nav>
+      <div class="sidebar-foot">
+        <div class="local-state"><span class="dot"></span><span>Local workspace<small>v0.1.0</small></span></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="crumb"><button class="icon-button menu" id="menu-button" aria-label="Toggle navigation" aria-expanded="false"></button><span class="crumb-root">Workspace</span><span class="slash">/</span><strong id="crumb">Overview</strong></div>
+        <div class="top-actions"><span class="mode-label"><span class="dot"></span> Static-only mode</span><button class="button primary" id="inspect-button"></button></div>
+      </header>
+      <main id="main" aria-live="polite">
+        <div class="loading">Loading workspace…</div>
+      </main>
+    </div>
+  </div>
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-header"><h2 id="dialog-title"></h2><button id="dialog-close" class="icon-button" aria-label="Close dialog"></button></div>
+    <div id="dialog-content" class="dialog-content"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>
